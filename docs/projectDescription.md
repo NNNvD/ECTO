@@ -1,5 +1,5 @@
 # Expert Consensus on Theory Development Methodology 
-### Version 1.0.3
+### Version 1.0.4
 
 
 ## General description 
@@ -153,6 +153,10 @@ We align six Delphi phases to the project’s core questions. Each phase proceed
 **Goal:** Define **performance criteria** and **rubrics** for theory education (conceptual rigor, formal precision, explanatory coherence, collaboration).  
 **Instrument:** Rate rubric criteria (validity, reliability, fairness); propose evidence of mastery; align with program outcomes.  
 **Output:** **Evaluation matrix & sample rubrics** (instructor guide).
+
+### Survey Round Closure
+
+The PI may close a survey round after the stated submission deadline even if one or more experts have not completed the survey. Experts may request an extension from the PI, who will consider requests on a case-by-case basis.
 
 ---
 ## 6\. Adding and Removing items 

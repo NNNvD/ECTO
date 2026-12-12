@@ -62,6 +62,7 @@
     <tr><td>0011</td><td><a href="{{ '/decisions/ADR-0011-concluding-phase1' | relative_url }}">Concluding Phase 1 of ECTO</a></td><td>2026-07-03</td><td>Accepted</td></tr>
     <tr><td>0012</td><td><a href="{{ '/decisions/ADR-0012-notify-experts-of-phase2-round1-item-1-correction' | relative_url }}">Notify experts of the Phase 2 Round 1 Item 1 correction</a></td><td>2026-10-22</td><td>Accepted</td></tr>
     <tr><td>0013</td><td><a href="{{ '/decisions/ADR-0013-phase2-round1-response-handling' | relative_url }}">Phase 2 Round 1 response handling decisions</a></td><td>2026-11-12</td><td>Accepted</td></tr>
+    <tr><td>0014</td><td><a href="{{ '/decisions/ADR-0014-survey-round-closure' | relative_url }}">Close Phase 2 Round 1 and define a survey round closure rule</a></td><td>2026-12-12</td><td>Accepted</td></tr>
   </tbody>
 </table>
 
