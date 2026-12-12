@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.5.3](https://github.com/NNNvD/ECTO/compare/v1.5.2...v1.5.3) (2026-12-12)
+
+
+### Bug Fixes
+
+* define survey round closure and extension procedure ([44b224f](https://github.com/NNNvD/ECTO/commit/44b224f52b0a1216ff9477c7d55ba7ad3caa1fef))
+* version the survey round closure procedure ([5e64163](https://github.com/NNNvD/ECTO/commit/5e641636c07867a4a66588b90f2d5775d3c75f70))
+
 ## [1.5.2](https://github.com/NNNvD/ECTO/compare/v1.5.1...v1.5.2) (2026-10-29)
 
 
